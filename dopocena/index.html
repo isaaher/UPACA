@@ -17,16 +17,19 @@ header img{width:170px;max-width:55vw;display:block;margin:0 auto}
 .slogan span{font-family:"Great Vibes",cursive;text-transform:none;letter-spacing:0;font-size:34px;margin-left:4px}
 .flag{display:flex;justify-content:center;gap:4px;margin:12px 0 0}.flag i{width:26px;height:3px;display:block}
 .adult{margin:18px auto 0;max-width:560px;border:1px solid var(--oro);border-radius:999px;padding:7px 16px;font-size:12.5px;letter-spacing:.06em;color:var(--oro)}
-main{max-width:980px;margin:0 auto;padding:10px 18px 40px}
+main{max-width:1060px;margin:0 auto;padding:10px 18px 40px}
 h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:30px;text-align:center;color:var(--oro);margin:26px 0 4px;letter-spacing:.06em}
 .intro{text-align:center;max-width:620px;margin:0 auto 22px;color:#e8d5c4}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
 .card{background:linear-gradient(180deg,var(--burdeos),var(--vino));border:1px solid rgba(217,195,161,.35);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;height:210px;object-fit:cover;display:block}
+.card img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;display:block;image-rendering:auto}
 .card .b{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card h3{font-family:"Cormorant Garamond",serif;font-size:24px;margin:0;color:var(--crema);font-weight:600;line-height:1.15}
 .card .pres{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--oro)}
-.card p{margin:2px 0 0;font-size:13.5px;color:#ead9c8}
+.card p{margin:2px 0 0;font-size:14px;color:#ead9c8}
+.card h5{margin:10px 0 0;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--oro);font-weight:600}
+.card ul{margin:4px 0 0;padding-left:18px;font-size:14px;color:#ead9c8}.card li{margin:2px 0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.chips span{font-size:11.5px;border:1px solid rgba(217,195,161,.5);border-radius:999px;padding:3px 10px;color:var(--oro)}
 .price{margin-top:auto;padding-top:10px;display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid rgba(217,195,161,.3)}
 .price b{font-family:"Cormorant Garamond",serif;font-size:32px;color:var(--oro);font-weight:600}
 .price small{font-size:11.5px;color:#cdb9a6}
@@ -47,24 +50,40 @@ footer{text-align:center;font-size:12px;color:#bfa995;padding:20px 18px 34px;bor
 </header>
 <main>
   <h2>Nuestro menú</h2>
-  <p class="intro">Cuatro presentaciones, un solo sabor de autor: helado cremoso de <strong>chocolate, caramelo y whisky</strong>, elaborado de forma artesanal en Maracaibo. Ideal para después de la cena.</p>
+  <p class="intro">Cuatro presentaciones, un solo sabor de autor: helado cremoso de <strong>chocolate, caramelo y whisky</strong>, elaborado de forma artesanal en Maracaibo. El whisky se incorpora en frío, después de pasteurizar la mezcla, para conservar su aroma. Ideal para después de la cena.</p>
   <div class="grid">
-    <article class="card"><img src="img/pote.jpg" alt="Pote de helado gourmet DOPOCENA">
-      <div class="b"><span class="pres">Pote individual · 4 oz · 115 g</span><h3>Pote de helado gourmet</h3>
-        <p>Helado de chocolate, caramelo y whisky terminado con salsa de caramelo y galleta de chocolate triturada.</p>
-        <div class="price"><b>$4,50</b><small>2 % vol. alc.</small></div></div></article>
-    <article class="card"><img src="img/sandwich.jpg" alt="Sándwich gourmet de helado DOPOCENA">
+    <article class="card"><img src="img/pote.jpg" alt="Pote de helado gourmet DOPOCENA" loading="lazy">
+      <div class="b"><span class="pres">Pote individual de 4 oz · 115 g</span><h3>Pote de helado gourmet</h3>
+        <p>Nuestro clásico. Una base cremosa de chocolate y caramelo, madurada con whisky y batida en frío para lograr una textura sedosa. Se termina con un hilo generoso de salsa de caramelo y trozos de galleta de chocolate.</p>
+        <h5>Lo que lleva</h5><ul><li>Helado artesanal de chocolate, caramelo y whisky</li><li>Salsa de caramelo por encima</li><li>Galleta de chocolate triturada</li></ul>
+        <h5>Notas de sabor</h5><p>Cacao intenso, caramelo tostado y el calor amaderado del whisky al final.</p>
+        <h5>Acompáñalo con</h5><p>Un café espresso o un whisky en las rocas.</p>
+        <div class="chips"><span>2 % vol.</span><span>−18 °C</span><span>+18</span></div>
+        <div class="price"><b>$4,50</b><small>Precio en US$</small></div></div></article>
+    <article class="card"><img src="img/sandwich.jpg" alt="Sándwich gourmet de helado DOPOCENA" loading="lazy">
       <div class="b"><span class="pres">Unidad individual · 100 g</span><h3>Sándwich gourmet de helado</h3>
-        <p>Helado de chocolate, caramelo y whisky entre dos galletas de chocolate, con borde de galleta triturada.</p>
-        <div class="price"><b>$4,00</b><small>Contiene alcohol</small></div></div></article>
-    <article class="card"><img src="img/bombones.jpg" alt="Caja de 6 bombones de helado DOPOCENA">
+        <p>Dos galletas suaves de chocolate abrazan una capa gruesa de helado de chocolate y whisky con vetas de caramelo. El borde se cubre con galleta de chocolate triturada para dar un toque crocante en cada mordida.</p>
+        <h5>Lo que lleva</h5><ul><li>Dos galletas de chocolate</li><li>Helado de chocolate, caramelo y whisky con vetas de caramelo</li><li>Borde de galleta de chocolate triturada</li></ul>
+        <h5>Notas de sabor</h5><p>Galleta tierna y crocante a la vez, centro cremoso y final de caramelo.</p>
+        <h5>Acompáñalo con</h5><p>Un capuchino o una copa de licor de café.</p>
+        <div class="chips"><span>1,4 % vol.</span><span>−18 °C</span><span>+18</span></div>
+        <div class="price"><b>$4,00</b><small>Precio en US$</small></div></div></article>
+    <article class="card"><img src="img/bombones.jpg" alt="Bombones de helado DOPOCENA" loading="lazy">
       <div class="b"><span class="pres">Caja de 6 unidades · 135 g</span><h3>Bombones de helado</h3>
-        <p>Seis bombones de helado de chocolate, caramelo y whisky bañados en chocolate blanco con hilos de caramelo.</p>
-        <div class="price"><b>$6,00</b><small>Contiene alcohol</small></div></div></article>
-    <article class="card"><img src="img/tarta.jpg" alt="Mini tarta de helado DOPOCENA">
-      <div class="b"><span class="pres">Unidad individual · 150 g</span><h3>Mini tarta de helado</h3>
-        <p>Base de galleta de chocolate, capa de caramelo y helado de chocolate, caramelo y whisky, con maní tostado.</p>
-        <div class="price"><b>$6,00</b><small>Contiene alcohol</small></div></div></article>
+        <p>Seis bocados de helado de chocolate, caramelo y whisky, bañados en una capa fina de chocolate blanco que se quiebra al morder y decorados con hilos de caramelo. Vienen en su caja de regalo, ideales para compartir o sorprender.</p>
+        <h5>Lo que lleva</h5><ul><li>Helado de chocolate, caramelo y whisky</li><li>Cobertura de chocolate blanco</li><li>Hilos de caramelo</li></ul>
+        <h5>Notas de sabor</h5><p>Contraste entre el chocolate blanco crujiente y el centro frío de cacao y whisky.</p>
+        <h5>Acompáñalo con</h5><p>Un vino dulce o un whisky añejo.</p>
+        <div class="chips"><span>1,7 % vol.</span><span>−18 °C</span><span>+18</span></div>
+        <div class="price"><b>$6,00</b><small>Precio en US$</small></div></div></article>
+    <article class="card"><img src="img/tarta.jpg" alt="Mini tarta de helado DOPOCENA" loading="lazy">
+      <div class="b"><span class="pres">Unidad individual en caja · 150 g</span><h3>Mini tarta de helado</h3>
+        <p>Una tarta individual por capas: base crocante de galleta de chocolate, una capa de caramelo, helado de chocolate y whisky, y una cobertura de caramelo con maní tostado. Se sirve en su caja para llevar o para regalar.</p>
+        <h5>Lo que lleva</h5><ul><li>Base de galleta de chocolate molida</li><li>Capa interna de caramelo</li><li>Helado de chocolate, caramelo y whisky</li><li>Cobertura de caramelo y maní tostado</li></ul>
+        <h5>Notas de sabor</h5><p>Crocante, cremosa y con capas que combinan cacao, caramelo y whisky.</p>
+        <h5>Acompáñalo con</h5><p>Un espresso doble o un whisky con un toque de agua.</p>
+        <div class="chips"><span>1,3 % vol.</span><span>−18 °C</span><span>+18</span></div>
+        <div class="price"><b>$6,00</b><small>Precio en US$</small></div></div></article>
   </div>
 
   <div class="info">
